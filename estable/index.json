@@ -1,0 +1,18 @@
+{
+  "formato": 1,
+  "canal": "estable",
+  "generado": "2026-12-24T01:19:49.858Z",
+  "estudio": {},
+  "noticias": [],
+  "instancias": [],
+  "cerradas": [
+    {
+      "ref": "4721962615d6a9e9c238d806",
+      "sello": {
+        "iv": "dhYTOlGkfq855dXB",
+        "tag": "o3hHLw196AiZgLoUKjn+zg==",
+        "datos": "zNZeMAUL2BVYUqgWq5sRIxJ3sP8lmuXQfrplFZcfJ1bTD3ljJQTh5OHW2UdilePVABXCLe7huwVGJ8DN28PYkf883hMInZ0+FxS5m0yPJj8jep1bmoUFdZYHHmwfLu91yDrZpQmZaklJCTKaMvMHalWGTzwhsY1OSpgo2A8FA7sEPEMwDOSvwLWocBG0IBPE4ud4sFwObuyZ2NEs9jmnnnw3JfPk05Ra8xWF0S7ffpCj566lptYlPG1mPZ34eKXR9d6/dIr+FDOv9gh06LbKpp8OAxmdGl3MZjTAx9pEXEVGpv/8y9fCeDuaUqMzCsHJ4TdMK6dCeuoxlbGRcNzg9Ek+lRPFAbLHmreGbdtQvZ9sW5JDksNOxuLH/l/NZIINZ3VFxBrYZ6pLRhTIQ5yUXFL+tmAXG8n+oa9tZ1fcBxlny0emFOh8/DDSS2YftvgX4078KnDyLedxd21V98PLAlipnwEjy19j+PlUpgh+VjOyx0DZTRb0/aKKPOdToCoVAFLqBCHn1y5HVPLfw36EW9dLI0/9HdTYnGXA0/jNzSFSQfXQStqyQ/g7RPHkfRICCw2Cl5tvUzlHyWa3zhTIE8uz94tOOzLOdU6cZ+ZSlVreISMKpBRqNpVxhQMNEjwiRwe9log9tikMXsvXR9tWglRjXVh4w3kOiMJCiSLu2eus3OiUpa/BIel2EJDx9p7Qix+1T2dIfHYsVohYF1cb0POUmWDWXL5MsbrhKV9Ivew13bE0gr+C3yR0Hg+t2X79Hf2TzI2ulO/lfpYfnQvmskF7kSbYAnaNOuCl/PRHHFcw3mSiiSd+V8jEsQSIOqwa04UWQ3dEsa2y3F9bvr1CawZErVPBY1PwJYywF4GVOvZm3Zha7LC6ABG4OBD5lPWP2JjlFCKbp6wS1CVxo2Oqew=="
+      }
+    }
+  ]
+}
