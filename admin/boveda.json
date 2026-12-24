@@ -1,0 +1,21 @@
+{
+  "formato": 1,
+  "sobre": {
+    "kdf": {
+      "N": 131072,
+      "r": 8,
+      "p": 1
+    },
+    "sal": "DW0GNsS0Vbk0qbJW/DY8ow==",
+    "sello": {
+      "iv": "ystUeGL9mojEGFbq",
+      "tag": "OAOnTzPlMjTz/ry5t2tTvw==",
+      "datos": "qeFsJlwIStnJdz5QzIA9C5qBBPBCjLEXPmnG8q85MpPJu3iZNFCY80EgN4t5viCAFGtYZQ=="
+    }
+  },
+  "contenido": {
+    "iv": "vhlACoekpdykFvCP",
+    "tag": "dN5GdSvOtRBsgRbtDmwzkA==",
+    "datos": "5lMaM2Wjj6gAaalx7unxmp3MrhZhhpdQ/7u6BNrO17ANVxlUu0+2bhz+fEWnI9a78zPsuZNUgRj5VOEyz2IJNGAhhmGNFraKxsFIxsPaLDdaiWxu8Yfj2Bu702E7XWLCsVdKK4fhy1HjLXVcc6VyuRQrFgSNq2PDVuWbCiDLhCgn8/FgYJWieLH1dZkbPVxinXVIqowzHfidGS1q1HXnL54cnC877bB/ipCZjNhA8d3HKqiykgsdbr2JS2dHLF6MTQ9oEq2rXQ8nv8n6lZqjfYC2qGYTsPL7FByXF6QMffe63XwRmZJpwr+QzAwk5dSi4rSs/cfAISwiVohppAlomUgWM3EnFNqu6D7lEP4omjts0uN5uefHxTKfY/Ix"
+  }
+}
