@@ -1,17 +1,24 @@
 {
   "formato": 1,
   "canal": "estable",
-  "generado": "2026-12-24T01:19:49.858Z",
-  "estudio": {},
+  "generado": "2026-12-24T01:26:57.494Z",
+  "estudio": {
+    "lema": "Tu puerta al universo Cosmic",
+    "redes": {},
+    "acceso": {
+      "jugarSinCuenta": true,
+      "microsoft": true
+    }
+  },
   "noticias": [],
   "instancias": [],
   "cerradas": [
     {
       "ref": "4721962615d6a9e9c238d806",
       "sello": {
-        "iv": "dhYTOlGkfq855dXB",
-        "tag": "o3hHLw196AiZgLoUKjn+zg==",
-        "datos": "zNZeMAUL2BVYUqgWq5sRIxJ3sP8lmuXQfrplFZcfJ1bTD3ljJQTh5OHW2UdilePVABXCLe7huwVGJ8DN28PYkf883hMInZ0+FxS5m0yPJj8jep1bmoUFdZYHHmwfLu91yDrZpQmZaklJCTKaMvMHalWGTzwhsY1OSpgo2A8FA7sEPEMwDOSvwLWocBG0IBPE4ud4sFwObuyZ2NEs9jmnnnw3JfPk05Ra8xWF0S7ffpCj566lptYlPG1mPZ34eKXR9d6/dIr+FDOv9gh06LbKpp8OAxmdGl3MZjTAx9pEXEVGpv/8y9fCeDuaUqMzCsHJ4TdMK6dCeuoxlbGRcNzg9Ek+lRPFAbLHmreGbdtQvZ9sW5JDksNOxuLH/l/NZIINZ3VFxBrYZ6pLRhTIQ5yUXFL+tmAXG8n+oa9tZ1fcBxlny0emFOh8/DDSS2YftvgX4078KnDyLedxd21V98PLAlipnwEjy19j+PlUpgh+VjOyx0DZTRb0/aKKPOdToCoVAFLqBCHn1y5HVPLfw36EW9dLI0/9HdTYnGXA0/jNzSFSQfXQStqyQ/g7RPHkfRICCw2Cl5tvUzlHyWa3zhTIE8uz94tOOzLOdU6cZ+ZSlVreISMKpBRqNpVxhQMNEjwiRwe9log9tikMXsvXR9tWglRjXVh4w3kOiMJCiSLu2eus3OiUpa/BIel2EJDx9p7Qix+1T2dIfHYsVohYF1cb0POUmWDWXL5MsbrhKV9Ivew13bE0gr+C3yR0Hg+t2X79Hf2TzI2ulO/lfpYfnQvmskF7kSbYAnaNOuCl/PRHHFcw3mSiiSd+V8jEsQSIOqwa04UWQ3dEsa2y3F9bvr1CawZErVPBY1PwJYywF4GVOvZm3Zha7LC6ABG4OBD5lPWP2JjlFCKbp6wS1CVxo2Oqew=="
+        "iv": "bONspyxN+zL4GfVg",
+        "tag": "1l4AHFRgQwASIHTVuha7KQ==",
+        "datos": "h87kYNbZoN4ZFdrgyFvfdkYllZAe1wnXTSY4uRpamLEVB5zua9zHykQ85B3v1bMebUr1Y0tOwBngbHxgCCJMCP6QyGUglGYpZyGkcAnZj/aKEMrefl9Aizk5mHk+2IcYxIkuDlwWOksjxrTvJsrVwI5AsJYreKoo+bPAT+TsC1EmNOL8NasEaLXgBY4RScVW1hP/EtH7rvDkYShwf2o9s9gmmaqYszzlmmtB3vpZQJV7ys0558HVTE5fgxXFiooNTm37/eVfDwbZXuvcL/oAg64TLz2yvvmAl0oWThB09KIELuIBo4Ayypc/zt4akB7c9VXiT+A/xtUSAZ9UXBNeMnzp9F9077siwOuWinGFGt0NiuY1oa55PTNxdrzNqkQx4cGvCDE6enZa342QsTxS9hJACPx79eXJ6B2qcJdqmBKKnXNxC9vc/xfpMjxqrdZRdaFw65O4KuPdx4FT1YJu5tTuYutc5JVL5J2twTwfBQlLgnlxdj8kFBFQ6Hd6RL5yYNTPlnt4E3UzB4z601LhMULE0QpAE6bxDe0+DFZwLjEscz6F+PYUJfhdfBeVZql+GCG5I0zn2pgN2u3kSV8slSnUPq3XASdd5zng7fK7VgSFPhUp5yAGV0U35Ea/OgsgqkSanyMA/GkljvUWyUb4WYMhbo/HgOGHImrMmtxrmtD2IlBHY7q2a2880HHEBx7LtXyBs+jms/AiYZh7gDKou2xdVuLJ0BuIvJ0ED9xo6KUAuH/jall5FyIu13vEM3r6Uuv2JVEHklALrzgLA3WktqSKIhACZR2Fp+NFcrMXfUWxGsgEdw3nHDicg6qOQPezMOyNnAHAF+nu5KbfkBS+JQ45pXqiexY+6jzCkwCapFGbzUWlu0wPgc47ulIAD1XG8fQDGyuIKfnzPaNKz0rk0w=="
       }
     }
   ]
