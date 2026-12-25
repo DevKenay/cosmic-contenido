@@ -1,10 +1,13 @@
 {
   "formato": 1,
   "canal": "estable",
-  "generado": "2026-12-25T04:36:13.070Z",
+  "generado": "2026-12-25T04:48:36.189Z",
   "estudio": {
     "lema": "Tu puerta al universo Cosmic",
-    "redes": {},
+    "redes": {
+      "discord": "https://discord.gg/etqpFAB8jh",
+      "twitch": "https://www.twitch.tv/DevKenay_2008"
+    },
     "acceso": {
       "jugarSinCuenta": true,
       "microsoft": true
@@ -16,9 +19,9 @@
     {
       "ref": "4721962615d6a9e9c238d806",
       "sello": {
-        "iv": "ux7+I1U37UbEcCek",
-        "tag": "KVi8dJz6T8WTAWIVBUFHQA==",
-        "datos": "UKLN7Sf+h8kgXv2af2+Ed2MhVuzsiyrQByr8a06nY6NTXRltpafc7L7XZH8zMbwqQ3l6eLclzjMnO0fXIJNH8m1xfMpQTZLu9FhuSPsFwBI1BpqZFSjFzsQ8rN2Z5WRKOwGYz3tetpnyD/LacvEwtoYQKtkpScGocQ7dXyilLWt5+TEnwrFDvamwiGSwW6YkOI8CM2Xm7VJPgm+xWP9bm+/A1tbdvi+qXZRxKv/1oc6HN5hoorxOcfU6dVFMil3V6KxTXSZE+AJoq69d65ugxzTGkWUgkFNpViPyfWFXYMoO/Oi6GfLdjDK6+D8w0SzzKpDMnoF/cypxZzP0DwIRM9wyet8E1oEIP7/2fDGIlEUwaTIXcDdMpvcuWosTaYVNb1TwX2hXkxwkbHxfEWLlJvWtcoJFRxqbwMw3gmp4ZK093Jw27QlFv6mNpDHQbeAZwl3p1lkhqgQTteMH4aohS18R8CSmpJEUoWHtNSdqlhxdzBP6mGUAKvGgG3a7VsEoZG9k9pUQXIEAOw5VTCJEXSHN8NMjnnj14UYgzVWOrCRExWqr06DDs9lmgg48eos31xRO1v88eJJNiWNX5UOUXtdkm5TbV/BWd989yWEjdo2hkAykZo8kUi/vt3m9miy4kxeFyqYVd7HCAwoAvWaRIB26vtmSSDY+IspI172MtwJI/jWOFz7/Gz/WEMspDOt+hrBTlwlMkA2azAbNcv4fTI7IsJiwz3K0SPtJJyGJRmJqhLWMM1IFC+FL0O1I8FnhHhJFxP2Fg0f7DeoXIRO7dqhFJO/N5aREc69WXDG5pB4lj/S+6f2Wj2xJxp3Zms+gPAR8jmkkA/qxnScsaWi47EICZzfRTAdYA7MWn3KIITlPu0C+QjRaYY/nPqUm6v68nnFBgzfEq1RiwNA8z0U84KvXiMAbKr9A7MaEpUdyjs6rksJCg7t3Kz9jDbzj9M4="
+        "iv": "hkEjj7z1jAaZ1g7Y",
+        "tag": "1ByvhsR6f2YLKumnWQkQEw==",
+        "datos": "bqL3EjlgBnqJ5t07i4jLYKb1jQ0Wo20FRc0vW4v+VpO/ImrogIbuADASgrHt3G7168W83m8xQlTWujRcj6PLafF1R26haCqg2oy84vP7prEUAqvASJ67e2ANp7AKo/sfgi2wFUw1bp+U8nVjXAlhQOAOqHClfFtX+8ZcudSjIECm0OACp3ZgSVrQkepgMZL8GDd0M9Oj8fb7oKzNxjlP9ph9+0ZX+FKwh9AzmHEw/JS0akGb9HZTdPgHD5m3RcRDjrs72q/8pCIbkyjBnlXse/S0Dp+0HWY4u4hAaVjASYc8n21daCqrhWcVjMsn55LeKg8qXV1a9NHXgB/oQLxPkb9yB0L0q5HQm+P13QJia1tKCyYta5KqYGpho0V0qrCkMad2AzMvpWV7DBexn6Z7OnNwt9+UTvbdEXrQu1N2u0vytG9EoTjyyv8pRZhZUy3nQYEVP306A0RjKgpUE2MvCR3n1zb4DzzQGUsFeBlLEhWq8A58/0hYSNF8FVOkvaZ3xvVOUh4FP8uM11MlmhhhnPiBSz/koVM3Vlg24Zm86VYsfkr18Lpz26Y3ZFdlOI89Eieexlbd2Pus+m2y/156bFSc1GicEEqeCU+trNt3cTodlwFw1XbqDplvaTfU8bl87Jn3rX2h1lKfcOxBWr3ctY2LNbCb6ljV9Bpp5XoiBlq9tdvWW3ysfnaPoyKFSNOZbekcligwuVhJzn29ZznzVEBfARej7EygrQt5nXx+K+7+PjeaMqielf5yeUnbjKtvwsbAJ9GifOggmRmTLIBa9vBJ4USgetLm7FnykfHdAXUXYzmCFLp/tBCAEBzWIL6sfryzS1koMokqix3PoRi8ZvJ+QiYCWpz6TH1C5HD3DdIIjEAnH/hb2koTCUFJGNDdDUo7rXDhML/zhQzhfk6r20umwFJ2/oNUVWmCkS1kWjwzZOiBe1oJ3bhov0ZBEHU="
       }
     }
   ]

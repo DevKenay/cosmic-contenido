@@ -1,10 +1,13 @@
 {
   "formato": 1,
   "canal": "beta",
-  "generado": "2026-12-24T01:26:57.851Z",
+  "generado": "2026-12-25T04:48:36.569Z",
   "estudio": {
     "lema": "Tu puerta al universo Cosmic",
-    "redes": {},
+    "redes": {
+      "discord": "https://discord.gg/etqpFAB8jh",
+      "twitch": "https://www.twitch.tv/DevKenay_2008"
+    },
     "acceso": {
       "jugarSinCuenta": true,
       "microsoft": true
