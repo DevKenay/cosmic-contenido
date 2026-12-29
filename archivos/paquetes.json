@@ -5,6 +5,11 @@
       "url": "https://github.com/DevKenay/cosmic-contenido/releases/download/archivos-20261224-011829-1a649b/paquete-918c3052cf3990b8768ec0ee6c6b4f9ce8deb0427aa9d0b0866d80dfaa6c7e96",
       "sha256": "918c3052cf3990b8768ec0ee6c6b4f9ce8deb0427aa9d0b0866d80dfaa6c7e96",
       "size": 23678556
+    },
+    {
+      "url": "https://github.com/DevKenay/cosmic-contenido/releases/download/archivos-20261229-013309-68c547/paquete-23327cfff3100824de0dbe1aa2dd2c4de4255fda1b0af1f02ea76ea0529926aa",
+      "sha256": "23327cfff3100824de0dbe1aa2dd2c4de4255fda1b0af1f02ea76ea0529926aa",
+      "size": 37178
     }
   ],
   "piezas": {
@@ -299,6 +304,10 @@
     "233c8662339abf56283c67f76412b176346291518d7e5c4d0fd52d07bdf3df93": [
       0,
       23513734
+    ],
+    "0847460311f717f06d6fc6e2fed1463a24d658c1c2ed24c19037a40e6cd737ba": [
+      1,
+      0
     ]
   }
 }
