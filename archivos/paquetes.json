@@ -10,6 +10,11 @@
       "url": "https://github.com/DevKenay/cosmic-contenido/releases/download/archivos-20261229-013309-68c547/paquete-23327cfff3100824de0dbe1aa2dd2c4de4255fda1b0af1f02ea76ea0529926aa",
       "sha256": "23327cfff3100824de0dbe1aa2dd2c4de4255fda1b0af1f02ea76ea0529926aa",
       "size": 37178
+    },
+    {
+      "url": "https://github.com/DevKenay/cosmic-contenido/releases/download/archivos-20261229-023936-85b254/paquete-00326a71bb7df840edd97239491c7dafe25caa5796776fe6d9633601c2f1e01e",
+      "sha256": "00326a71bb7df840edd97239491c7dafe25caa5796776fe6d9633601c2f1e01e",
+      "size": 1123340
     }
   ],
   "piezas": {
@@ -308,6 +313,78 @@
     "0847460311f717f06d6fc6e2fed1463a24d658c1c2ed24c19037a40e6cd737ba": [
       1,
       0
+    ],
+    "e88ebf2d1e79d950ec03dee1ce7846140d924a97d1d20082e5d045e020dbf694": [
+      2,
+      0
+    ],
+    "8d4a4c8ed3403ef4645f26ea8028a3da82f40004b924466425f434fc7ee24166": [
+      2,
+      402332
+    ],
+    "bdddc583a0f00cf2b53fe18935b551e98e2b5db57dc103f9db274dcf97d48f86": [
+      2,
+      949052
+    ],
+    "7eca97c8e6f1940dfff8f8762dd0811a211a5657e4fcf1251e383561fafd040c": [
+      2,
+      949103
+    ],
+    "1352e8dec641dccc092782e855c15c31a9a92b49fc3db8639e551889569cda1e": [
+      2,
+      949179
+    ],
+    "3b1ddae2344c3ba5b9a34d910b530de2a5be2aec1f44cd57ae163a0742916b94": [
+      2,
+      1034240
+    ],
+    "442ae2e5c15c0959cf3aaa31de4d1ff9cf3d7bbe7da5c84ce470a0fabddaf144": [
+      2,
+      1034442
+    ],
+    "38b32cf271894ff71c0a637fa565dc288fd77fa6fc38bbeac46891c217fb4ea7": [
+      2,
+      1034484
+    ],
+    "dd55fc1e2044a8a204e34dfa35e4d490c8caaf9a165c6cc3fcbef78954ec05e6": [
+      2,
+      1039206
+    ],
+    "f47c0685c79243be3878016ea896122212379eb7cf8de723f7404d21b81a47ef": [
+      2,
+      1048555
+    ],
+    "7b16953c53d84ab5959ec8bd6fd0f342081cd85ceeeef7526256554f518151d9": [
+      2,
+      1057902
+    ],
+    "c24101c79734f0ef53dccd6551e9b799f06b05c2a40b18bf4afc6443d4b58740": [
+      2,
+      1067231
+    ],
+    "e51e7d33e82a0ebf743421114c40698c4fcfa3fd225bda880ea660b843554309": [
+      2,
+      1076590
+    ],
+    "22d0dca11d9a53e1718195d51823a2e6674fb367f719682171bf39571917f721": [
+      2,
+      1085921
+    ],
+    "62d4a9eec74ac947d02c7071c09456a97014373470a1c659228b80a4237ee060": [
+      2,
+      1095282
+    ],
+    "8d297af3aa974e7b0c9ba16bdd4dd73e043e74d5a18f94ae2aa3797d6acb3220": [
+      2,
+      1104627
+    ],
+    "f5f3d963665edd20ef45a3aad294d068f470171d43e2a918018ee4c34831a50c": [
+      2,
+      1113970
+    ],
+    "1cdbad675a4c128874b72ba6607977207369a035f55f8527cd01c3453ae7534c": [
+      2,
+      1123317
     ]
   }
 }
